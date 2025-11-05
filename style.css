@@ -3,7 +3,7 @@
 *{
     margin: 0;
     padding: 0;
-  
+    /* box-sizing: border-box; */
 }
 
 body {
@@ -193,7 +193,7 @@ input{
     justify-self: center;
     align-self: start;
     text-align: center;
-    
+    overflow-y: auto;
 }
 
 .image-train{
@@ -212,6 +212,7 @@ input{
     margin-bottom: 15px;
     /* padding-bottom: 15px;
     border-bottom: 3px solid #4FA890;  */
+    
 }
 
 .separator-resultat {
@@ -219,4 +220,6 @@ input{
     height: 2px;
     background-color: #4FA890;
     margin-bottom: 15px;
+    max-height: 400px;
 }
+
