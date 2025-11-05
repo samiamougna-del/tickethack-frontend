@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <link rel="stylesheet" href="style.css">
     <meta charset="UTF-8">
@@ -7,8 +7,44 @@
     <title>Document</title>
 </head>
 <body>
-  
+    <header class="header">
+        <a class="tickethack">Tickethack</a>
+            <div class="header-right">
+                <a class="cart">Cart</a>
+                <a class="booking">Bookings</a>
+            </div>    
+    </header>
     
+    <div class="titre">
+        <h1>Explore the world effortlessly by train!</h1>
+            <span class="span"> Compare, book and enjoy cheap prices for train tickets: your journey starts on Tickethack.</span>
+
+    </div>
+    
+            <form class="container-depart">
+                
+                <input class="depart" type="text" name="depart" placeholder="Departure"/>
+                <div class="separator-recherche"></div>
+                <input class="arrival" type="text" name="arrival" placeholder="Arrival"/>
+
+                <input class="calendar" type="date" name="date" />
+
+                <button class="button">Search</button>
+            </form>
+       
+        
+
+       
+            <container class="container-resultat" id="resultats">
+                <img class="image-train" src="./images/train.png" alt="train"/>
+                <div class="separator-resultat"></div>
+                <p>It's time to book your future trip.</p>
+                
+            </container>
+        
+    </div>   
+
 <script src="script.js"></script>   
+
 </body>
 </html>
