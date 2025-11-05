@@ -3,7 +3,7 @@
 *{
     margin: 0;
     padding: 0;
-    box-sizing; border-box;
+  
 }
 
 body {
@@ -193,6 +193,7 @@ input{
     justify-self: center;
     align-self: start;
     text-align: center;
+    
 }
 
 .image-train{
